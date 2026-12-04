@@ -1,6 +1,6 @@
 # Sinergias multisensor y estrategias de fusión SAR-Óptico-LiDAR para evaluación de emergencias ambientales
 
-**Curso de posgrado · Diamante (Entre Ríos), 2026**
+**Curso de posgrado · Diamante (Entre Ríos), Argentina, 2026**
 
 **Héctor Francisco del Valle** · ORCID [0000-0002-3329-1057](https://orcid.org/0000-0002-3329-1057)
 
@@ -13,6 +13,7 @@ Laboratorio de Ecología, Meteorología y Gestión de Fuegos (LEMIV), Facultad d
 | | DOI |
 |---|---|
 | Todas las versiones (DOI de concepto) | [10.5281/zenodo.23929604](https://doi.org/10.5281/zenodo.23929604) |
+| Versión 1.7.0 | [10.5281/zenodo.24834407](https://doi.org/10.5281/zenodo.24834407) |
 | Versión 1.6.1 | [10.5281/zenodo.24424981](https://doi.org/10.5281/zenodo.24424981) |
 | Versión 1.6.0 | [10.5281/zenodo.24424779](https://doi.org/10.5281/zenodo.24424779) |
 | Versión 1.5.0 | [10.5281/zenodo.24375044](https://doi.org/10.5281/zenodo.24375044) |
@@ -72,6 +73,6 @@ Las imágenes Pléiades y Pléiades Neo de `02_Practica/00_COMUN/10_Alta_resoluc
 
 ## Cómo citar
 
-del Valle, H. F. (2026). *Sinergias multisensor y estrategias de fusión SAR-Óptico-LiDAR para evaluación de emergencias ambientales. Curso de posgrado, Diamante (Entre Ríos), 2026* (Versión 1.6.1) [Material de curso]. Zenodo. https://doi.org/10.5281/zenodo.24424981
+del Valle, H. F. (2026, 4 de diciembre). *Sinergias multisensor y estrategias de fusión SAR-Óptico-LiDAR para evaluación de emergencias ambientales. Curso de posgrado, Diamante (Entre Ríos), Argentina, 2026* (Versión 1.7.0) [Materiales del Curso de Posgrado, Maestría Profesional en Geomática Aplicada a la Gestión de Riesgos Ambientales, CeReGeo, FCyT, UADER, en articulación con el CICyTTP-CONICET, dictado en octubre y noviembre de 2026]. Zenodo. https://doi.org/10.5281/zenodo.24834407
 
 También puede usar el botón **Cite this repository** de GitHub o el archivo `CITATION.cff`.
