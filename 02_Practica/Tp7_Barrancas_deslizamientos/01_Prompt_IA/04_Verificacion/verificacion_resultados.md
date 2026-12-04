@@ -99,7 +99,19 @@ banda que exportó.
 | Píxeles confirmados en referencia | 0 | 0 | — | |
 | Píxeles confirmados en el control independiente | 0 de 5.513 decididos | | — | Mitad sur del anillo |
 
-| Volumen | Cicatriz | Depósito | Escarpa de control |
+| Volumen con el MDS del vehículo aéreo no tripulado (VANT) (01/12/2026) | Cicatriz | Depósito | Escarpa de control |
+|---|---|---|---|
+| MDE antes / después | IGN 5 m / VANT 2018 | IGN 5 m / VANT 2018 | IGN 5 m / VANT 2018 |
+| Sesgo restado (m) | −0,90 | −0,90 | −0,90 |
+| Ruido zona estable (m, desvío y NMAD) | 1,73 y 1,01 | 1,73 y 1,01 | 1,73 y 1,01 |
+| Área (m²) | 2.900 (116 píxeles de 5 m) | 1.325 (53 píxeles) | 53.950 |
+| Volumen (m³) | −21.236 | 6.601 | −60.367 |
+| Volumen detectable ± incertidumbre (m³) | −21.080 ± 933 | 6.601 ± 631 | −38.729 ± 4.024 |
+| % píxeles > 2 desvíos, signo esperado | 98 | 100 | 11 |
+| % píxeles > 2 desvíos, signo contrario | 0 | 0 | 9 |
+| ¿Detectable? | Sí: el control queda en +0,06 m | Sí | — |
+
+| Volumen, ejercicio de método | Cicatriz | Depósito | Escarpa de control |
 |---|---|---|---|
 | MDE antes / después | GLO-30 / IGN 5 m | GLO-30 / IGN 5 m | GLO-30 / IGN 5 m |
 | Sesgo restado (m) | +0,83 | +0,83 | +0,83 |

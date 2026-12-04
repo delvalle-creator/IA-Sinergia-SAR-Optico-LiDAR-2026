@@ -18,5 +18,8 @@ COSMO-SkyMed y la grieta se leen de Tp7_Barrancas_deslizamientos\02_Subsets_SNAP
 Grieta_2018); Pleiades necesita internet.
 La capa de cicatriz y deposito tiene los dos poligonos del docente interpretados sobre el CBERS-4A de 2 m del 26/09/2026
 (22/10/2026, a confirmar con fotos de campo). La grieta va en rojo grueso con halo blanco.
+Grupo "VANT IGN 13/10/2018" (01/12/2026): el MDS del vehículo aéreo no tripulado (VANT) en SRVN16 (0,5 m), su diferencia con el IGN 2013, el
+corredor de la escarpa, la cicatriz y el deposito trazados sobre el VANT y los perfiles P1 a P3 (Tp7_Barrancas_deslizamientos\
+02_Subsets_SNAP_QGIS\VANT_IGN_2018 y 04_Tablas_de_trabajo).
 Marcadores: el sitio, la barranca y la cicatriz. Grupo "Para seguir": velocidad vertical HyP3 2025-2026 del Tp10,
 susceptibilidad HIPOTETICA a fisuras en viviendas y los puntos de ICESat-2 cada 20 m (cota menos IGN 2013).

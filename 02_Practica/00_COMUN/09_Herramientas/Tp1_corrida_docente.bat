@@ -3,10 +3,10 @@ rem Corrida del docente del Tp1, pasos 4 (ASF), 5 (LiDAR) y 7 (matriz de converg
 rem para los seis sitios con la ventana y la fecha de evento de su practico.
 rem El paso 3 (Planetary Computer) ya se corrio el 18/10/2026 con las mismas ventanas.
 rem Uso, en el Miniforge Prompt con el entorno sar activado:
-rem     D:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN\09_Herramientas\Tp1_corrida_docente.bat
+rem     G:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN\09_Herramientas\Tp1_corrida_docente.bat
 rem Si un sitio falla, sigue con el siguiente; cada script deja su bitacora en
 rem Tp1_Convergencia\05_Resultados\06_Control_calidad.
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
 
 echo.
 echo ==================== B_CONCORDIA  (Tp6: pico de la crecida del Uruguay)

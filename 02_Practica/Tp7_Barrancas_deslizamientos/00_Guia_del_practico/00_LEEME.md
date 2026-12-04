@@ -1,13 +1,13 @@
 # Tp7 — Guía paso a paso
 
 Jueves, 9 a 13 h. Sitio `E1_DIAMANTE_BARRANCA`. Grilla común EPSG:32721 (UTM 21 S),
-10 m para la interferometría y 30 m para los volúmenes.
+10 m para la interferometría; 5 m para el volumen con el vehículo aéreo no tripulado (VANT) y 30 m para el ejercicio de método.
 
 Antes de empezar, en el **Miniforge Prompt**:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp7_Barrancas_deslizamientos\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp7_Barrancas_deslizamientos\03_Scripts
 ```
 
 Deje esa ventana abierta toda la mañana. Todas las órdenes de esta guía se
@@ -48,6 +48,10 @@ Fuente: CONAE, proyecto Impactar; Pléiades y Pléiades Neo, Airbus Defence and 
 En este práctico: Diamante, `E1_DIAMANTE_BARRANCA_CBERS4A_DIAMANTE_20260926_...`: 26/09/2026, la ciudad y la barranca; ERGAS 1,71.
 
 Fuente: INPE / CAST, CBERS-4A WPM L4, licencia CC BY 4.0. Catálogo STAC del INPE, colección CB4A-WPM-L4-DN-1, https://data.inpe.br/stac/browser/collections/CB4A-WPM-L4-DN-1
+
+**MDS del VANT del IGN (13/10/2018).** El Instituto Geográfico Nacional relevó la barranca con un VANT (dron) eBee Plus el sábado 13/10/2018, 23 días después del comienzo del deslizamiento. El original es un modelo digital de superficie (MDS) de 0,1 m en POSGAR 2007 faja 5 con alturas elipsoidales (`00_COMUN\08_Originales_crudos\VANT_IGN_Diamante_20181013`). Para el práctico **se ajustó al datum vertical del IGN, SRVN16, con GEOIDE-Ar16** (ondulación de 17,6 m en el sitio) y se promedió a 0,5 m: `02_Subsets_SNAP_QGIS\VANT_IGN_2018\E1_DIAMANTE_BARRANCA_MDS_VANT_IGN_20181013_SRVN16_0p5m` (.dim y .tif, con sus metadatos). Al lado está su diferencia con el MDE del IGN de 2013 (`..._dZ_VANT2018_menos_IGN2013_0p5m`) y el corredor de la escarpa (`E1_corredor_escarpa_VANT2018.gpkg`). Es un MDS: incluye el monte y los edificios. Es el único modelo de elevación del práctico posterior al evento. Todo MDE o MDS que se use en Argentina debe estar en SRVN16 antes de compararlo con otro.
+
+Fuente: Elaboración propia a partir del Modelo Digital de Superficie (MDS) y relevamiento VANT en Diamante, Entre Ríos (13/10/2018), Instituto Geográfico Nacional (IGN).
 
 **Embeddings anuales AlphaEarth Foundations (Google y Google DeepMind).** 64 números por píxel de 10 m que resumen un año entero de Sentinel-1, Sentinel-2, Landsat, GEDI, clima y otras fuentes, aprendidos por un modelo de inteligencia artificial. Las dimensiones (`A00` a `A63`) no tienen significado físico propio: sirven para clasificar con pocas muestras, buscar zonas parecidas y detectar cambios entre años. Vienen en enteros de 8 bits tal como los entrega Google (`..._AlphaEarth_embeddings_<año>_10m`); para pasarlos a valores reales, valor = signo(DN) × (DN / 127,5)², y −128 es sin dato. El `..._CP1_CP2_CP3_RGB_8bit.tif` muestra las tres primeras componentes principales para mirar en QGIS; sus colores no tienen significado fijo. Resumen un año, no una fecha; 2026 todavía no existe y se usa 2025, el último.
 
@@ -469,6 +473,22 @@ cicatriz, al pie de la barranca o en el río.
 **Error típico.** Digitalizar sobre el Spotlight sin verificar su georreferencia:
 si está corrido, el polígono queda corrido respecto del MDE.
 
+**Segunda pasada: cicatriz y depósito sobre el MDS del VANT (13/10/2018).** **YA VIENE HECHO**
+`04_Tablas_de_trabajo\E1_cicatriz_y_deposito_VANT2018.gpkg`, trazado con una regla escrita sobre la
+diferencia entre el MDS del VANT del IGN y el MDE del IGN de 2013
+(`02_Subsets_SNAP_QGIS\VANT_IGN_2018\E1_DIAMANTE_BARRANCA_dZ_VANT2018_menos_IGN2013_0p5m.tif`):
+
+- **cicatriz** = píxeles que bajan más de 4,3 m (dos NMAD de la escarpa de control) dentro de
+  `E1_corredor_escarpa_VANT2018.gpkg` (25 m a cada lado del borde de la barranca);
+- **depósito** = píxeles que suben más de 4,3 m a menos de 60 m de la cicatriz, ladera abajo y
+  fuera del corredor;
+- limpieza: cierre y apertura de 1 m; se descartan las piezas menores de 100 m² (500 m² en el depósito).
+
+En QGIS se reproduce con `Ráster > Calculadora ráster` (`"dZ@1" < -4.3` y `"dZ@1" > 4.3`),
+`Ráster > Conversión > Poligonizar` y `Vectorial > Herramientas de geoproceso > Intersección`
+con el corredor. Compare el polígono del grupo (CBERS-4A) con el del VANT:
+`--formas ..\04_Tablas_de_trabajo\E1_cicatriz_y_deposito_VANT2018.gpkg --comparar_con <gpkg del grupo>`.
+
 ---
 
 ## Paso 5. Volumen por diferencia de MDE
@@ -492,25 +512,27 @@ el script lo compara con una escarpa de control a más de 200 m de las formas.
 | `E1_DIAMANTE_BARRANCA_FABDEM_v1-2.tif` | GLO-30 sin bosque ni edificios, 30 m | 2011–2015 | EGM2008 | terreno |
 | `E1_DIAMANTE_BARRANCA_IGN_MDE_5m.tif` | IGN MDE-Ar aerofotogramétrico, 5 m (hojas 3360-02-2) | vuelo de **2013** (metadato `0009 - 2013 - Rio Parana - Sector 3.5.pdf`) | SRVN16 (sistema nacional; verificar) | **superficie** |
 | `E1_DIAMANTE_BARRANCA_IGN_MDE_mosaico2018.tif` | el mismo MDE del IGN, mosaico armado en el curso de 2018 (metros enteros; 0 sobre el río) | el del IGN, no 2018 | ídem | superficie |
+| `..\VANT_IGN_2018\E1_DIAMANTE_BARRANCA_MDS_VANT_IGN_20181013_SRVN16_0p5m.tif` | MDS fotogramétrico del VANT eBee Plus del IGN, 0,1 m promediado a 0,5 m (cubre la barranca y la ciudad, unos 1 × 1,4 km) | **13/10/2018**, 23 días después del comienzo del deslizamiento | **SRVN16** (alturas elipsoidales POSGAR 2007 menos GEOIDE-Ar16, 17,6 m) | **superficie** |
 
-**Ninguno es posterior a octubre de 2018.** El GLO-30 (2011–2015) y el IGN (2013) son
-los dos anteriores al evento, y el «mosaico2018» es el mismo IGN armado en 2018, no un
-relevamiento de ese año. Con estos MDE **no se mide el volumen movilizado en 2018**:
-la diferencia entre ellos mezcla la diferencia de producto (datum, resolución,
-método) con cualquier cambio de la barranca entre 2011–2015 y 2013. Este paso se hace
-como **ejercicio de método**: cómo se mide el sesgo en zona estable, cómo se calcula el
-ruido y cuándo un volumen sería detectable. El resultado se informa así. Si se
-consigue un MDE posterior al evento (un vuelo del IGN posterior a 2018 o un LiDAR
-aerotransportado), ése es el «después».
+**El único MDE posterior al evento es el MDS del VANT del IGN (13/10/2018).** El GLO-30
+(2011–2015) y el IGN (2013) son anteriores, y el «mosaico2018» es el mismo IGN armado en 2018,
+no un relevamiento de ese año. Por eso el paso tiene dos corridas:
 
-**Qué par comparar.** GLO-30 (antes, 2011–2015) contra IGN 5 m («después», 2013): los
-dos son modelos de **superficie** e incluyen el dosel de la ladera, así que la altura
-de los árboles se cancela en buena parte. El FABDEM es de terreno: compararlo con el IGN
-(superficie) daría un «dZ» igual a la altura del monte de la ladera, que no es un
-movimiento. **Orden único:** `--antes` el GLO-30 y `--despues` el IGN; con
-`dZ = después − antes`, una pérdida de material da dZ negativo. **Píxel de 30 m** (`--pixel 30`): el del GLO-30. Llevar el GLO-30 a 5 m
-inventaría detalle que no tiene (regla del curso: no se afina a un píxel más chico que
-el nativo); el IGN se promedia a 30 m.
+1. **El volumen del evento:** IGN 5 m (2013) «antes» y MDS del VANT (2018) «después», a **5 m**
+   (`--pixel 5`: el del IGN, que no se afina; el VANT se promedia a 5 m). Los dos son modelos de
+   **superficie**, así que el dosel se cancela en buena parte, pero el monte que creció y las obras
+   entre 2013 y 2018 entran en la diferencia. El VANT está corrido 1,5 m al este y 3,5 m al sur
+   respecto del IGN: el script lo corrige solo cuando el nombre del archivo dice `VANT`
+   (`--dx_despues -1.5 --dy_despues 3.5`). Su vuelo cubre sólo la barranca y la ciudad: el anillo
+   del paso 3 queda afuera y el sesgo se mide en la meseta urbana dentro del vuelo
+   (`04_Tablas_de_trabajo\E1_zona_estable_VANT2018.gpkg`).
+2. **Ejercicio de método:** GLO-30 «antes» contra IGN 5 m «después», a **30 m** (`--pixel 30`: el
+   del GLO-30, que no se afina; el IGN se promedia). Como los dos son anteriores al evento, la
+   diferencia mezcla la diferencia de producto (datum, resolución, método) con cualquier cambio
+   entre 2011–2015 y 2013: sirve para aprender a reconocer un artefacto.
+
+El FABDEM es de terreno: compararlo con un MDS daría un «dZ» igual a la altura del monte de la
+ladera, que no es un movimiento. Con `dZ = después − antes`, una pérdida de material da dZ negativo.
 
 **Zona estable.** Por defecto el script usa el anillo `E1_zona_referencia.gpkg`
 del paso 3 y le quita el agua del JRC (ocurrencia ≥ 50 %): la cota del río cambia
@@ -520,9 +542,16 @@ puede dibujar una zona estable sólo en tierra firme, lejos de la barranca
 `04_Tablas_de_trabajo\E1_zona_estable_tierra.gpkg`) y pasarla con
 `--zona_estable`; sirve igual para el paso 3 y para éste.
 
-**Orden:**
+**Órdenes:**
 
 ```
+python Tp7_03_cicatriz_y_volumen.py ^
+  --antes ..\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\E1_DIAMANTE_BARRANCA_IGN_MDE_5m.tif ^
+  --despues ..\02_Subsets_SNAP_QGIS\VANT_IGN_2018\E1_DIAMANTE_BARRANCA_MDS_VANT_IGN_20181013_SRVN16_0p5m.tif ^
+  --pixel 5 --formas ..\04_Tablas_de_trabajo\E1_cicatriz_y_deposito_VANT2018.gpkg ^
+  --zona_estable ..\04_Tablas_de_trabajo\E1_zona_estable_VANT2018.gpkg --sufijo _VANT2018 ^
+  --comparar_con ..\04_Tablas_de_trabajo\E1_cicatriz_y_deposito.gpkg
+
 python Tp7_03_cicatriz_y_volumen.py ^
   --antes ..\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\E1_DIAMANTE_BARRANCA_CopernicusDEM30.tif ^
   --despues ..\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\E1_DIAMANTE_BARRANCA_IGN_MDE_5m.tif ^
@@ -531,22 +560,28 @@ python Tp7_03_cicatriz_y_volumen.py ^
 
 Argumentos: `--antes` y `--despues` (necesarios una vez que existe el GeoPackage
 de formas; si faltan, el script termina con `Faltan --antes y --despues (los dos
-MDE a comparar).`), `--pixel 30` (por defecto: el del GLO-30; los MDE se promedian a esa grilla), `--zona_estable` (vacío: usa
-`E1_zona_referencia.gpkg` sin el agua del JRC).
+MDE a comparar).`), `--pixel` (5 con el VANT, 30 en el ejercicio), `--formas` (por defecto
+`E1_cicatriz_y_deposito.gpkg`), `--zona_estable` (vacío: usa `E1_zona_referencia.gpkg` sin el
+agua del JRC; con el VANT hay que pasar `E1_zona_estable_VANT2018.gpkg`), `--sufijo` (para no
+pisar las salidas de la otra corrida) y `--dx_despues`, `--dy_despues` (corrimiento del MDE
+posterior; con el VANT, −1,5 y 3,5 por defecto).
 
 **Qué debe observar.** Sin `--zona_estable`, `Zona estable: anillo del paso 2 sin el
 agua del JRC (ocurrencia >= 50 %).` (o el `AVISO` si no hubo conexión). Después, «Sesgo entre MDE en la zona estable: ±x,xx m (desvío y,yy m).
 Se resta.» y una línea por forma y por control: área, dZ medio, volumen, volumen
 detectable con su incertidumbre (2σ × área del píxel × √n, suponiendo errores
 independientes) y el porcentaje de píxeles que supera dos desvíos con el signo
-esperado y con el contrario. Sale `05_Resultados/04_Tablas/E1_volumenes.csv`.
+esperado y con el contrario. Salen `05_Resultados/04_Tablas/E1_volumenes_VANT2018.csv` y
+`E1_volumenes.csv` (ejercicio). Con el VANT, la corrida del desarrollo dio un sesgo de
+−0,90 m, la cicatriz −7,32 m (−21.236 m³), el depósito +4,98 m (6.601 m³) y la escarpa de
+control +0,06 m, con 11 % y 9 % de píxeles sobre dos desvíos en cada sentido.
 
 **Control.** Si los píxeles no superan dos desvíos con el signo esperado, o si
-el mismo patrón aparece en la escarpa de control, el volumen **no es detectable
-con estos MDE** y así se informa. Con un MDE de 30 m frente a una
-barranca de pocas decenas de metros de ancho, es lo esperable. Y aunque fuera
-detectable, **no es el volumen del evento de 2018** (los dos MDE son anteriores):
-escríbalo así en la entrega.
+el mismo patrón aparece en la escarpa de control, el volumen **no es detectable**
+y así se informa. Con el VANT el control queda centrado en cero y el cambio es detectable;
+con dos MDE anteriores al evento (el ejercicio) el patrón se repite en la escarpa y no lo es.
+Si los polígonos se trazaron con el mismo umbral de dZ, el porcentaje de píxeles sobre dos
+desvíos dentro de ellos es alto por construcción: lo que prueba la detección es el control.
 
 **Errores típicos.** `Falta la zona estable`: corra el paso 3 o pase
 `--zona_estable`. Rutas con espacios sin comillas.
@@ -591,7 +626,9 @@ MDE) en monte y ciudad es esperable: el MDE de superficie mide copas y techos.
 **Puntos cada 20 m sobre la cicatriz.** `python Tp7_04_icesat2_20m_cicatriz.py`
 compara la cota del terreno de ATL08 cada 20 m (`h_te_best_fit_20m`) con el IGN,
 restando el sesgo local, y la contrasta con el rango de las laderas sin evento:
-un punto fuera de ese rango es un indicio puntual, no un patrón.
+un punto fuera de ese rango es un indicio puntual, no un patrón. Lea en el mismo lugar la
+diferencia VANT 2018 − IGN 2013: si ahí no hubo cambio en 2018, el cambio que ve ICESat-2 es
+posterior.
 
 ---
 
@@ -600,7 +637,7 @@ un punto fuera de ese rango es un indicio puntual, no un patrón.
 Responda `07_Preguntas_y_entrega/preguntas.md` citando el archivo de cada cifra.
 Antes de irse, controle que estén las bitácoras en
 `05_Resultados/06_Control_calidad/` (`Tp7_01_pares.log`, `Tp7_02_deformacion.log`,
-`Tp7_03_volumen.log`, `Tp7_04_icesat2_20m.log`) y anote en un texto los parámetros
+`Tp7_03_volumen_VANT2018.log`, `Tp7_03_volumen.log`, `Tp7_04_icesat2_20m.log`) y anote en un texto los parámetros
 de SNAPHU que usó.
 
 ## Ampliación (optativa, fuera de la evaluación)

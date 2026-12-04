@@ -30,7 +30,7 @@ Salida, en cada practico de la escena: <Tp>\\02_Subsets_SNAP_QGIS\\SAOCOM_gamma0
 USO (Miniforge Prompt, entorno sar):
     python procesar_saocom_topsar.py                       (todas las escenas)
     python procesar_saocom_topsar.py --solo EOL1ASARSAO1B15520854 EOL1ASARSAO1B15543480
-    python procesar_saocom_topsar.py --origen D:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\08_Originales_crudos\\SAOCOM --trabajo D:\\TEMP\\_saocom_trabajo --rehacer
+    python procesar_saocom_topsar.py --origen G:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\08_Originales_crudos\\SAOCOM --trabajo D:\\TEMP\\_saocom_trabajo --rehacer
 """
 import argparse
 import datetime as _dt
@@ -561,7 +561,7 @@ def copiar_arbol(src, dst):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--origen", default=r"D:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN\08_Originales_crudos\SAOCOM")
+    ap.add_argument("--origen", default=r"G:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN\08_Originales_crudos\SAOCOM")
     ap.add_argument("--trabajo", default=r"D:\TEMP\_saocom_trabajo")
     ap.add_argument("--solo", nargs="*")
     ap.add_argument("--rehacer", action="store_true")

@@ -18,7 +18,7 @@ Bitácoras en `Tp6_Inundaciones\05_Resultados\06_Control_calidad\`. Ningún paso
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp6_Inundaciones\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp6_Inundaciones\03_Scripts
 ```
 
 **Paso 1.** `--pixel 20`, `--desde 2023-10-01`, `--hasta 2024-06-30`, `--fecha_umbral 2023-11-04` (antes `--pico`), `--umbral_vv` (vacío = Otsu), `--orbita` (vacío = la más frecuente), `--referencia_seca` (una o varias fechas separadas por coma), `--persistencia 2`.

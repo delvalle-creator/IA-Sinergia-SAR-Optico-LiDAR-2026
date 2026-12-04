@@ -3,8 +3,8 @@
 ## Objetivo general
 
 Determinar si hubo deformación previa en la barranca de Diamante en octubre de
-2018 y evaluar con qué modelos de elevación se podría estimar el volumen
-movilizado (los disponibles son anteriores al evento), combinando interferometría en dos bandas
+2018 y estimar el volumen movilizado con el único modelo de elevación posterior al evento (el MDS
+del vehículo aéreo no tripulado (VANT) del IGN del 13/10/2018) frente al IGN de 2013, combinando interferometría en dos bandas
 (X y C), óptico y modelos de elevación, y **declarando qué parte del resultado
 es detectable y qué parte es ruido**.
 
@@ -27,11 +27,10 @@ es detectable y qué parte es ruido**.
    independiente de la usada como referencia (por ejemplo, la mitad norte del
    anillo como referencia y la sur como control).
 5. Digitalizar la cicatriz y el depósito con un protocolo escrito y calcular el
-   volumen por diferencia de MDE (GLO-30 «antes» e IGN 5 m «después», a 30 m: una
-   pérdida da dZ negativo), restando el sesgo medido en zona estable y
-   comparando con una escarpa de control, y
-   declarar que, con dos MDE anteriores al evento, el resultado es un ejercicio de
-   método y no el volumen de 2018.
+   volumen por diferencia de MDE (IGN 5 m de 2013 «antes» y MDS del VANT del IGN de 2018
+   «después», a 5 m y en SRVN16: una pérdida da dZ negativo), restando el sesgo medido en
+   zona estable y comparando con una escarpa de control; y reconocer, con la resta de dos
+   MDE anteriores al evento (GLO-30 e IGN, a 30 m), un artefacto que no es el volumen de 2018.
 6. Controlar el MDE con alturas de terreno de ICESat-2 (ATL08) y declarar el
    límite de detección del volumen.
 

@@ -58,7 +58,7 @@ ESTRUCTURA QUE ESCRIBE
 
 USO (Miniforge Prompt)
     conda activate sar
-    cd /d D:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN
+    cd /d G:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN
     python datos_crudos.py estado
     python datos_crudos.py copiar_locales --sitios B_CONCORDIA F_BOVRIL           (muestra el total)
     python datos_crudos.py copiar_locales --sitios B_CONCORDIA F_BOVRIL --confirmar

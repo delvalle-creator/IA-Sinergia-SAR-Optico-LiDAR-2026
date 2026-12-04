@@ -23,7 +23,7 @@ Geoides: la ondulacion N se interpola (bilineal) en las grillas del docente:
 Si no esta la grilla EGM2008, se usa alturas_a_egm2008() de funciones_lidar.py (PROJ, us_nga_egm08_25).
 
 USO (Miniforge Prompt, entorno sar):
-    cd /d D:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN
+    cd /d G:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN
     python alturas_lidar_egm2008.py                      (todos los sitios con tablas)
     python alturas_lidar_egm2008.py --sitios C_FEDERAL
 """

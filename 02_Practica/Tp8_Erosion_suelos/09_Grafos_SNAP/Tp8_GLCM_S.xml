@@ -3,7 +3,7 @@
   <node id="Read">
     <operator>Read</operator>
     <parameters>
-      <file>D:\CURSOS_CEREGEO_2026\02_Practica\Tp8_Erosion_suelos\02_Subsets_SNAP_QGIS\F_textura_S_C_10m.tif</file>
+      <file>G:\CURSOS_CEREGEO_2026\02_Practica\Tp8_Erosion_suelos\02_Subsets_SNAP_QGIS\F_textura_S_C_10m.tif</file>
     </parameters>
   </node>
   <node id="dB">
@@ -47,7 +47,7 @@
     <operator>Write</operator>
     <sources><sourceProduct refid="GLCM"/></sources>
     <parameters>
-      <file>D:\CURSOS_CEREGEO_2026\02_Practica\Tp8_Erosion_suelos\05_Resultados\02_Rasters\F_GLCM_S_HH_dB_5x5.tif</file>
+      <file>G:\CURSOS_CEREGEO_2026\02_Practica\Tp8_Erosion_suelos\05_Resultados\02_Rasters\F_GLCM_S_HH_dB_5x5.tif</file>
       <formatName>GeoTIFF</formatName>
     </parameters>
   </node>

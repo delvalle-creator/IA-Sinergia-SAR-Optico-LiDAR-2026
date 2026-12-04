@@ -26,7 +26,7 @@ Salida, en el practico de cada sitio:
       SNAP_DIMAP, QGIS_GeoTIFF, RGB_copol_cruzada_cociente, Grafos_SNAP, LEEME_S1_crudo.md
 
 USO (Miniforge Prompt, entorno sar):
-    python D:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\procesar_s1_crudo.py            (todos los sitios)
+    python G:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\procesar_s1_crudo.py            (todos los sitios)
     python ...\\procesar_s1_crudo.py --sitios C_FEDERAL                                   (uno)
     python ...\\procesar_s1_crudo.py --rehacer                                            (pisa lo hecho)
 SNAP baja solo la orbita y el Copernicus DEM la primera vez (hace falta internet).

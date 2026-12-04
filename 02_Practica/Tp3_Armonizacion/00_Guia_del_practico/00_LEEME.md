@@ -72,7 +72,7 @@ que el docente dejó bajados. No hace falta red: sólo se leen los `.h5`.
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp3_Armonizacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp3_Armonizacion\03_Scripts
 python ..\..\Tp1_Convergencia\03_Scripts\Tp1_05_buscar_lidar.py --sitio A2_IBICUY --solo_contar
 ```
 

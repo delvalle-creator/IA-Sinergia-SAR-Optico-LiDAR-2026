@@ -43,7 +43,7 @@ Sentinel-2 las bandas de 20 m se llevan a 10 m por vecino mas proximo para que
 el .dim tenga un solo tamano de banda; se declara en sus metadatos.
 
 USO (Miniforge Prompt, entorno sar):
-    cd /d D:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN
+    cd /d G:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN
     python armar_subsets.py Tp9                 (muestra que hay y que falta)
     python armar_subsets.py Tp9 --confirmar     (arma los subsets)
     python armar_subsets.py Tp9 --confirmar --solo nisar_gcov s1_rtc

@@ -5,7 +5,7 @@ y mismos tamanos que dentro del .zip). Se puede cortar y volver a correr.
 Los .zip no se borran.
 
 Uso, en el Miniforge Prompt con el entorno sar:
-    python D:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\09_Herramientas\\descomprimir_hyp3.py E_PARANA_DIAMANTE
+    python G:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\09_Herramientas\\descomprimir_hyp3.py E_PARANA_DIAMANTE
 """
 import glob
 import os
@@ -13,7 +13,7 @@ import sys
 import time
 import zipfile
 
-BASE = r"D:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN\08_Originales_crudos\HYP3"
+BASE = r"G:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN\08_Originales_crudos\HYP3"
 
 
 def completo(z, carpeta):

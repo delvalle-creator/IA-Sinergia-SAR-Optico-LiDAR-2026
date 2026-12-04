@@ -1,6 +1,6 @@
 # Tp7 — Barrancas y deslizamientos: deformación y cicatriz
 
-**Pregunta del práctico:** ¿hay deformación previa en la ladera, y con qué MDE se podría medir el volumen movilizado? (Los MDE disponibles son anteriores al evento: el volumen se calcula como ejercicio de método.)
+**Pregunta del práctico:** ¿hay deformación previa en la ladera, y con qué MDE se podría medir el volumen movilizado? (El volumen se mide con el MDS del vehículo aéreo no tripulado (VANT) del IGN del 13/10/2018, el único modelo posterior al evento, frente al IGN de 2013; la resta de dos MDE anteriores, GLO-30 e IGN, queda como ejercicio de método.)
 
 **Sitio:** `E1_DIAMANTE_BARRANCA`, la barranca del río Paraná en Diamante
 (WGS84: −60,71 / −32,135 / −60,575 / −32,015; ventana tomada del polígono `.kml`
@@ -35,7 +35,7 @@ barranca y cuando existe el par interferométrico en banda X (COSMO-SkyMed,
 |---|---|---|---|
 | 1 | `Tp7_01_pares_insar_C.py` | **SE CORRE** (búsqueda) / **YA VIENE HECHO** (pedido a HyP3) | Busca pares Sentinel-1 SLC sobre el sitio con `asf_search`, los lista con días y línea de base perpendicular; con `--hyp3 N` pide los N mejores a ASF HyP3 |
 | 2 | `Tp7_02_coherencia_y_deformacion.py` | **SE CORRE** | Coherencia y desplazamiento de cada banda en la ladera y en la zona de referencia (sinergia) y deformación confirmada por todas las bandas (fusión de decisión) |
-| 3 | `Tp7_03_cicatriz_y_volumen.py` | **SE CORRE** | Volumen perdido en la cicatriz y ganado en el depósito por diferencia de MDE (GLO-30 «antes», IGN «después»), descontando el sesgo medido en una zona estable, con el signo esperado y una escarpa de control |
+| 3 | `Tp7_03_cicatriz_y_volumen.py` | **SE CORRE** | Volumen perdido en la cicatriz y ganado en el depósito por diferencia de MDE (IGN 2013 «antes» y MDS del VANT 2018 «después», a 5 m; ejercicio: GLO-30 e IGN, a 30 m), descontando el sesgo medido en una zona estable, con el signo esperado y una escarpa de control |
 | 4 | `Tp7_04_icesat2_20m_cicatriz.py` | **SE CORRE** | Cotas de ICESat-2 cada 20 m sobre la cicatriz frente al IGN, con el sesgo local y el rango de las laderas sin evento |
 | 5 | `Tp7_05_velocidad_y_susceptibilidad.py` | **AMPLIACIÓN** | Velocidad vertical 2025–2026 del Tp10 por franja y susceptibilidad hipotética a fisuras, con umbral de 2σ |
 | 6 | `Tp7_06_embeddings_cambio.py` | **AMPLIACIÓN** | Semejanza de los embeddings AlphaEarth 2018–2025 por zona |
@@ -67,9 +67,9 @@ para quien consiga un par SAOCOM de otro período, pero eso ya es otra pregunta.
 
 - `05_Resultados/04_Tablas/E1_coherencia_y_desplazamiento.csv` y su lectura.
 - `05_Resultados/02_Rasters/E1_deformacion_confirmada.tif`, con la regla escrita.
-- `05_Resultados/04_Tablas/E1_volumenes.csv`, con el sesgo y el ruido restados, el signo esperado y el control.
+- `05_Resultados/04_Tablas/E1_volumenes_VANT2018.csv` (y `E1_volumenes.csv`, el ejercicio), con el sesgo y el ruido restados, el signo esperado y el control.
 - La tabla de verificación completa (`01_Prompt_IA/04_Verificacion/verificacion_resultados.md`).
-- El polígono `04_Tablas_de_trabajo/E1_cicatriz_y_deposito.gpkg`.
+- El polígono `04_Tablas_de_trabajo/E1_cicatriz_y_deposito.gpkg` y su comparación con el del VANT (`E1_cicatriz_y_deposito_VANT2018.gpkg`).
 - Las bitácoras de `05_Resultados/06_Control_calidad/`.
 - Las respuestas de `07_Preguntas_y_entrega/preguntas.md`.
 

@@ -17,7 +17,7 @@ La validación completa con el Tp4 (unos 140 puntos por mapa, al azar, al menos 
 
 Convenciones de esta guía:
 
-- `D:\...\02_Practica` es `D:\CURSOS_CEREGEO_2026\02_Practica` en la computadora del docente. Use la ruta de su equipo.
+- `D:\...\02_Practica` es `G:\CURSOS_CEREGEO_2026\02_Practica` en la computadora del docente. Use la ruta de su equipo.
 - Los menús de QGIS están en la interfaz en español (QGIS 3.x). Si su QGIS está en inglés, el menú equivalente va entre paréntesis la primera vez.
 - Cada programa escribe una **bitácora** (`.log`) en `05_Resultados/06_Control_calidad/`. Lo que ve en pantalla queda guardado ahí: no copie a mano.
 
@@ -65,7 +65,7 @@ Fuente: The AlphaEarth Foundations Satellite Embedding dataset is produced by Go
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp10_Impacto_urbano\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp10_Impacto_urbano\03_Scripts
 python ..\..\00_COMUN\configuracion_comun.py
 ```
 
@@ -447,7 +447,7 @@ python Tp10_05_velocidad_subsidencia.py --sitio E_PARANA_DIAMANTE --carpeta ..\0
 **Órdenes** (desde `Tp4_Validacion\03_Scripts`; una por variante):
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
 python Tp4_02_muestreo_estratificado.py --mapa ..\..\Tp10_Impacto_urbano\05_Resultados\02_Rasters\B_CONCORDIA_variante_multisensor.tif --banda 1 --minimo 50
 ```
 

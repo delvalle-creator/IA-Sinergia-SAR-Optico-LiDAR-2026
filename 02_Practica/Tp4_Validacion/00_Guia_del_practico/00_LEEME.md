@@ -12,7 +12,7 @@ Abra el **Miniforge Prompt** (menú Inicio de Windows) y escriba:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
 ```
 
 `/d` hace falta porque el Miniforge Prompt arranca en `C:` y la práctica está en `D:`. Todas las órdenes de esta guía se escriben desde esa carpeta.

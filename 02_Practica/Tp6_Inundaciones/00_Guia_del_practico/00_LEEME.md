@@ -10,7 +10,7 @@ Miniforge Prompt:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp6_Inundaciones\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp6_Inundaciones\03_Scripts
 ```
 
 Compruebe los insumos que el práctico no genera:
@@ -203,7 +203,7 @@ El Tp4 usa el nombre del archivo como `<NOMBRE>`, así que cada copia se valida 
 Desde la carpeta de scripts del Tp4:
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
 python Tp4_02_muestreo_estratificado.py --mapa ..\..\Tp6_Inundaciones\05_Resultados\02_Rasters\B_variante_C_20231104.tif --banda 1
 ```
 
@@ -242,7 +242,7 @@ Salida: `Tp6_Inundaciones\05_Resultados\04_Tablas\tabla_de_variantes_agua.csv`. 
 Vuelva a la carpeta del Tp6:
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp6_Inundaciones\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp6_Inundaciones\03_Scripts
 python Tp6_04_profundidad.py --pixel 20 --variante multisensor --suavizado 7
 python Tp6_04_profundidad.py --pixel 20 --variante multisensor_20231104 --suavizado 7 --mde fabdem
 ```

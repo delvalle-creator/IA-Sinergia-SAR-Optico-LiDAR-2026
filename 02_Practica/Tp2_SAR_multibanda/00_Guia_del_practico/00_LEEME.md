@@ -73,7 +73,7 @@ compara con el Sentinel-1 RTC del Planetary Computer (paso 8).
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\03_Scripts
 python ..\..\Tp1_Convergencia\03_Scripts\Tp1_03_buscar_optico_y_C.py --sitio A2_IBICUY --desde 2026-09-01 --hasta 2026-10-15
 ```
 
@@ -327,7 +327,7 @@ dB se pasa primero a lineal en su propia grilla y recién después se promedia.
 **(c)** Con el Sentinel-1 de SNAP del paso 3 (rutas de ejemplo; ajuste la fecha):
 
 ```
-python Tp2_01_pila_multibanda.py --sitio A2_IBICUY --fecha_c 2026-09-26 --extra "C_SNAP_gamma0_VV=D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\A2_IBICUY_S1_20260926_Gamma0_VV_Spk.tif|Sentinel-1 SNAP|5.6|2026-09-26|gamma0|D|68" --extra "C_SNAP_gamma0_VH=D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\A2_IBICUY_S1_20260926_Gamma0_VH_Spk.tif|Sentinel-1 SNAP|5.6|2026-09-26|gamma0|D|68"
+python Tp2_01_pila_multibanda.py --sitio A2_IBICUY --fecha_c 2026-09-26 --extra "C_SNAP_gamma0_VV=G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\A2_IBICUY_S1_20260926_Gamma0_VV_Spk.tif|Sentinel-1 SNAP|5.6|2026-09-26|gamma0|D|68" --extra "C_SNAP_gamma0_VH=G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\A2_IBICUY_S1_20260926_Gamma0_VH_Spk.tif|Sentinel-1 SNAP|5.6|2026-09-26|gamma0|D|68"
 ```
 
 Va en **una sola línea**. Si la parte en una línea larga, termine cada línea con `^`
@@ -337,7 +337,7 @@ Va en **una sola línea**. Si la parte en una línea larga, termine cada línea 
 ruta se elige la HH y la VH. Se agregan dos `--extra` más a la misma orden:
 
 ```
---extra "P_BIOMASS_gamma0_HH=D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\A2_IBICUY_BIOMASS_P_20261005.tif#1|BIOMASS|69.0|2026-10-05|gamma0E|A|6" --extra "P_BIOMASS_gamma0_VH=D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\A2_IBICUY_BIOMASS_P_20261005.tif#3|BIOMASS|69.0|2026-10-05|gamma0E|A|6"
+--extra "P_BIOMASS_gamma0_HH=G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\A2_IBICUY_BIOMASS_P_20261005.tif#1|BIOMASS|69.0|2026-10-05|gamma0E|A|6" --extra "P_BIOMASS_gamma0_VH=G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\A2_IBICUY_BIOMASS_P_20261005.tif#3|BIOMASS|69.0|2026-10-05|gamma0E|A|6"
 ```
 
 El programa lo reproyecta con sus puntos de enlace y lo promedia en lineal: deben salir

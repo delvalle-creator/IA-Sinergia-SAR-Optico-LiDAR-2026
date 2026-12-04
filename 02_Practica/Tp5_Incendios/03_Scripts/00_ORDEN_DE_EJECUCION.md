@@ -20,7 +20,7 @@ Todas las bitácoras quedan en `Tp5_Incendios\05_Resultados\06_Control_calidad\`
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\03_Scripts
 ```
 
 **Paso 1.** Argumentos y valores por defecto: `--pixel 20`, `--c_pre 2020-07-16`, `--c_post 2020-09-26`, `--opt_pre` (vacío), `--opt_post 2020-10-13`, `--alos2_pre 2019`, `--alos2_post 2020`, `--saocom_pre_hv` y `--saocom_post_hv` (vacíos). Opcionales: `--c_pre_extra` y `--c_post_extra` (otras fechas de la misma órbita, promediadas en lineal), `--nbr_nir B08|B8A`, `--alos2_desde AAAA-MM-DD`.

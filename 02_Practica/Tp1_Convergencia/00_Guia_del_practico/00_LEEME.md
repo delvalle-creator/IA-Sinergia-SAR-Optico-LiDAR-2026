@@ -67,7 +67,7 @@ bibliotecas.
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
 python ..\..\00_COMUN\configuracion_comun.py
 ```
 
@@ -85,9 +85,9 @@ Si es la primera vez que usa esta computadora, revise además el entorno complet
 desde `00_COMUN`:
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN
 python comprobar_entorno.py
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
 ```
 
 `comprobar_entorno.py` revisa la versión de Python y cada biblioteca, que GDAL lea

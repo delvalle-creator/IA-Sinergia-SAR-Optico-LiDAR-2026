@@ -4,7 +4,7 @@ Los scripts se corren desde esta carpeta, en el Miniforge Prompt:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\03_Scripts
 ```
 
 | Paso | Script o herramienta | Marca | Qué hace | Entrada | Salida | Tiempo aprox. |
@@ -29,15 +29,15 @@ detiene; la segunda, después de digitalizar, calcula.
 ```
 python Tp2_01_pila_multibanda.py --sitio A2_IBICUY --fecha_c 2026-09-26
 python Tp2_01_pila_multibanda.py --sitio A2_IBICUY --fecha_c 2026-09-26 ^
-       --extra "C_SNAP_gamma0_VV=D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\A2_IBICUY_S1_20260926_Gamma0_VV_Spk.tif|Sentinel-1 SNAP|5.6|2026-09-26|gamma0|D|68" ^
-       --extra "C_SNAP_gamma0_VH=D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\A2_IBICUY_S1_20260926_Gamma0_VH_Spk.tif|Sentinel-1 SNAP|5.6|2026-09-26|gamma0|D|68" ^
-       --extra "P_BIOMASS_gamma0_HH=D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\A2_IBICUY_BIOMASS_P_20261005.tif#1|BIOMASS|69.0|2026-10-05|gamma0E|A|6" ^
-       --extra "P_BIOMASS_gamma0_VH=D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\A2_IBICUY_BIOMASS_P_20261005.tif#3|BIOMASS|69.0|2026-10-05|gamma0E|A|6"
+       --extra "C_SNAP_gamma0_VV=G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\A2_IBICUY_S1_20260926_Gamma0_VV_Spk.tif|Sentinel-1 SNAP|5.6|2026-09-26|gamma0|D|68" ^
+       --extra "C_SNAP_gamma0_VH=G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\A2_IBICUY_S1_20260926_Gamma0_VH_Spk.tif|Sentinel-1 SNAP|5.6|2026-09-26|gamma0|D|68" ^
+       --extra "P_BIOMASS_gamma0_HH=G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\A2_IBICUY_BIOMASS_P_20261005.tif#1|BIOMASS|69.0|2026-10-05|gamma0E|A|6" ^
+       --extra "P_BIOMASS_gamma0_VH=G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\02_Subsets_SNAP_QGIS\QGIS_GeoTIFF\A2_IBICUY_BIOMASS_P_20261005.tif#3|BIOMASS|69.0|2026-10-05|gamma0E|A|6"
 python Tp2_01_pila_multibanda.py --sitio F_BOVRIL --novasar 47974 --fecha_c 2023-09-17
 python Tp2_01_pila_multibanda.py --sitio F_BOVRIL --novasar 47974 --fecha_c 2023-09-17 --desplazamiento -92 -484
 python Tp2_01_pila_multibanda.py --sitio A1_DELTA_QUEMAS --fecha_c 2020-07-16 ^
-       --extra "L_SAOCOM_gamma0_HH=D:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\02_Subsets_SNAP_QGIS\SAOCOM_gamma0\QGIS_GeoTIFF\A1_DELTA_QUEMAS_SAOCOM_L_20200721_QP_gamma0_Gamma0_HH.tif|SAOCOM-1A|23.5|2020-07-21|gamma0E" ^
-       --extra "L_SAOCOM_gamma0_HV=D:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\02_Subsets_SNAP_QGIS\SAOCOM_gamma0\QGIS_GeoTIFF\A1_DELTA_QUEMAS_SAOCOM_L_20200721_QP_gamma0_Gamma0_HV.tif|SAOCOM-1A|23.5|2020-07-21|gamma0E"
+       --extra "L_SAOCOM_gamma0_HH=G:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\02_Subsets_SNAP_QGIS\SAOCOM_gamma0\QGIS_GeoTIFF\A1_DELTA_QUEMAS_SAOCOM_L_20200721_QP_gamma0_Gamma0_HH.tif|SAOCOM-1A|23.5|2020-07-21|gamma0E" ^
+       --extra "L_SAOCOM_gamma0_HV=G:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\02_Subsets_SNAP_QGIS\SAOCOM_gamma0\QGIS_GeoTIFF\A1_DELTA_QUEMAS_SAOCOM_L_20200721_QP_gamma0_Gamma0_HV.tif|SAOCOM-1A|23.5|2020-07-21|gamma0E"
     (opcionales: --min_validos 20, el valor por defecto;
                  --desplazamiento DX DY en metros, sólo para NovaSAR, DX + = este, DY + = norte)
 

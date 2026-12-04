@@ -4,7 +4,7 @@ Todo se corre desde el **Miniforge Prompt**, con el entorno `sar`, parado en est
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp10_Impacto_urbano\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp10_Impacto_urbano\03_Scripts
 ```
 
 La numeración es la de la guía (`00_Guia_del_practico\00_LEEME.md`); los pasos 0, 1, 3 y 4 de la guía no corren nada (el 4 se hace en QGIS después del 6).

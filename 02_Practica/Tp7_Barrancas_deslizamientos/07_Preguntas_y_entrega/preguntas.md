@@ -39,11 +39,12 @@ Cada respuesta cita el archivo (y la fila o banda) del que sale la cifra.
 7. **Volumen y su límite de detección.** Dé el sesgo restado, el ruido, el
    volumen de la cicatriz y del depósito, el volumen detectable con su
    incertidumbre y el porcentaje de píxeles sobre dos desvíos con el signo
-   esperado y con el contrario (`E1_volumenes.csv`). ¿Se repite el patrón en la
-   escarpa de control? ¿Es detectable el volumen con estos MDE? Los dos (GLO-30
-   2011–2015 e IGN 2013) son anteriores al evento: ¿qué mide entonces esa
-   diferencia? ¿Qué MDE haría falta para medir el volumen de 2018, y con qué
-   resolución, dado el ancho de la cicatriz (unos 55 m)?
+   esperado y con el contrario, con el MDS del vehículo aéreo no tripulado (VANT) del IGN (13/10/2018) como
+   «después» (`E1_volumenes_VANT2018.csv`). ¿Se repite el patrón en la escarpa de
+   control? ¿Es detectable? ¿Qué parte del dZ puede no ser el deslizamiento, si los dos
+   modelos son de superficie? Compare con el ejercicio GLO-30 e IGN (`E1_volumenes.csv`):
+   los dos son anteriores al evento, ¿qué mide entonces esa diferencia? ¿Qué cambia en
+   la cicatriz y en el depósito trazados sobre el CBERS-4A frente a los del VANT?
 
 8. **Control con ICESat-2.** ¿Cuántos segmentos ATL08 válidos cayeron en tierra
    firme estable (fuera de la ladera, del anillo urbano y del río)? ¿Qué sesgo,

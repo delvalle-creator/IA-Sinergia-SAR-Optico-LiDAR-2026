@@ -4,7 +4,7 @@ Todos los scripts se corren desde esta carpeta, en el Miniforge Prompt:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
 ```
 
 Antes del primer práctico, una sola vez por computadora, se revisa el entorno desde
@@ -12,7 +12,7 @@ Antes del primer práctico, una sola vez por computadora, se revisa el entorno d
 conexión a los catálogos):
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN
 python comprobar_entorno.py
 ```
 

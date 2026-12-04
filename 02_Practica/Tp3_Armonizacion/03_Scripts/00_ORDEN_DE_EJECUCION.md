@@ -4,7 +4,7 @@ Los scripts se corren desde esta carpeta, en el Miniforge Prompt:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp3_Armonizacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp3_Armonizacion\03_Scripts
 ```
 
 | Paso | Script o herramienta | Marca | Qué hace | Entrada | Salida |
@@ -54,9 +54,9 @@ cruzada es la VH: la HV de BIOMASS trae interferencia de radiofrecuencia sin cor
 Caso de control en Bovril (NovaSAR con desplazamiento conocido):
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\03_Scripts
 python Tp2_01_pila_multibanda.py --sitio F_BOVRIL --novasar 47974 --fecha_c 2023-09-17
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp3_Armonizacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp3_Armonizacion\03_Scripts
 python Tp3_01_cubo_comun.py --sitio F_BOVRIL --fecha_optico 2023-09-10 --pixel 20
 python Tp3_02_medir_corregistro.py --sitio F_BOVRIL --pixel 20 --ref OPT_S2_B08 --mov S_NovaSAR_sigma0_HH
 ```
@@ -69,9 +69,9 @@ rígido, baja la mediana a 0,25 px y sigue con 4 px de dispersión y 10,6 px de 
 entra a fusión de píxel):
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp2_SAR_multibanda\03_Scripts
 python Tp2_01_pila_multibanda.py --sitio F_BOVRIL --novasar 47974 --fecha_c 2023-09-17 --desplazamiento DX DY
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp3_Armonizacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp3_Armonizacion\03_Scripts
 python Tp3_01_cubo_comun.py --sitio F_BOVRIL --fecha_optico 2023-09-10 --pixel 20
 python Tp3_02_medir_corregistro.py --sitio F_BOVRIL --pixel 20 --ref OPT_S2_B08 --mov S_NovaSAR_sigma0_HH
 ```

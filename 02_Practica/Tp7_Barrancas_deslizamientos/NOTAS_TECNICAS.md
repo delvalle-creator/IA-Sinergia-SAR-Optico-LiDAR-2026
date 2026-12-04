@@ -21,6 +21,7 @@ de la escena COSMO-SkyMed Spotlight).
 | — | IGN | MDE 5 m | verificar en metadatos | Archivo del curso |
 | — | Copernicus DEM | GLO-30 | TanDEM-X 2011–2015 | Planetary Computer |
 | — | ICESat-2 | ATL08 v007 | desde octubre de 2018 | `Tp1_05` |
+| — | IGN | MDS del vehículo aéreo no tripulado (VANT) eBee Plus, 0,1 m (promediado a 0,5 m, SRVN16) | 13/10/2018 | `02_Subsets_SNAP_QGIS/VANT_IGN_2018`; original en `00_COMUN/08_Originales_crudos/VANT_IGN_Diamante_20181013` |
 
 ## Decisiones y su fundamento
 
@@ -108,7 +109,9 @@ ese mes y no hay par en L.
 **Volumen.** `dZ = después − antes`, con el sesgo de la zona estable restado. Un
 píxel es detectable si |dZ| supera dos desvíos del ruido de la zona estable. El
 GLO-30 está sobre EGM2008; el IGN, sobre su sistema vertical (a verificar:
-SRVN16). La diferencia de datum entra en el sesgo; la de resolución, no.
+SRVN16). La diferencia de datum entra en el sesgo; la de resolución, no. El MDS del VANT
+venía en alturas elipsoidales POSGAR 2007 y se pasó a SRVN16 con GEOIDE-Ar16 (17,6 m):
+todo MDE o MDS que se compare en Argentina va en SRVN16.
 
 **ICESat-2.** `h_te_best_fit` es altura elipsoidal (WGS 84). Se convierte a
 EGM2008 con PROJ (`alturas_a_egm2008`, grilla `us_nga_egm08_25`); si la grilla
@@ -123,18 +126,22 @@ el error sería de unos 15 m). Se comparan sólo segmentos en tierra firme estab
    ladera (≈ 0,41, cerca del mínimo de 0,3), buena parte de la ladera puede quedar
    sin decidir: la fusión no afirma nada donde una banda no tiene dato.
 3. **Los MDE ya vienen recortados** en `02_Subsets_SNAP_QGIS\QGIS_GeoTIFF` (GLO-30,
-   FABDEM, IGN 5 m y el mosaico IGN de 2018). El volumen se calcula a 30 m (el píxel del
-   GLO-30): el IGN se promedia a esa grilla y el GLO-30 no se afina.
+   FABDEM, IGN 5 m y el mosaico IGN de 2018) y en `02_Subsets_SNAP_QGIS\VANT_IGN_2018` (MDS
+   del VANT). El volumen del evento se calcula a 5 m (IGN «antes», VANT «después»; el VANT
+   se promedia); el ejercicio de método, a 30 m (el GLO-30 no se afina). El vuelo del VANT
+   cubre sólo la barranca y la ciudad (unos 1 × 1,4 km).
 4. **El control de los segmentos de 100 m con ICESat-2 se hace en QGIS.** La guía
    da el procedimiento con la tabla LiDAR del sitio, que ya trae la cota del
    terreno en EGM2008 y en SRVN16 y los valores del GLO-30 y del FABDEM en cada
    segmento. Los puntos de 20 m sobre la cicatriz los compara `Tp7_04`.
-5. **Fechas de los MDE: ninguno es posterior al evento.** El GLO-30 es de 2011–2015
+5. **Fechas de los MDE: sólo el VANT es posterior al evento.** El GLO-30 es de 2011–2015
    y el IGN de 5 m es un vuelo de 2013 (metadato `0009 - 2013 - Rio Parana - Sector
    3.5.pdf`); el «mosaico2018» es el mismo IGN armado en el curso de 2018. La diferencia
-   entre ellos no es el volumen movilizado en 2018: el paso 5 es un ejercicio de método
-   (sesgo, ruido, límite de detección). El GLO-30 y el IGN son modelos de superficie
-   (con dosel); el FABDEM es de terreno: no se mezcla con el IGN.
+   entre ellos no es el volumen movilizado en 2018: es el ejercicio de método del paso 5.
+   El MDS del VANT del IGN (13/10/2018) sí es posterior: frente al IGN de 2013 mide el
+   evento, pero como los dos son modelos de superficie, el monte que creció y las obras
+   entre 2013 y 2018 también entran en la diferencia. El FABDEM es de terreno: no se mezcla
+   con un MDS.
 6. **Servicios en red.** La consulta a ASF y al JRC y el pedido a HyP3 se corren
    una vez antes del curso, con conexión.
 
@@ -209,10 +216,9 @@ el error sería de unos 15 m). Se comparan sólo segmentos en tierra firme estab
 - ICESat-2 cada 20 m (`icesat2_20m_cicatriz.py`, h_te_best_fit_20m de ATL08 v007).
   - En el borde de la cicatriz da −13,4 m (haz fuerte, 2025) y −3,7 m (haz débil) frente al IGN.
   - En el depósito da +0,1 a +3,2 m (haz débil, 2024).
-  - Es un indicio coherente con retroceso del borde y material al pie, dentro del error de las laderas (−9,2 a +0,8 m).
-- A futuro: hace falta un MDE posterior a 2018. Los MDE del curso (IGN 2013 y GLO-30 2011–2015) son anteriores al
-  evento y su diferencia no mide lo que se movió. Se necesita un vuelo de dron o de LiDAR aerotransportado, o un par
-  estéreo de Pléiades, de resolución igual o mejor que 5 m.
+  - Es un indicio coherente con retroceso del borde y material al pie, dentro del error de las laderas (−9,0 a +0,8 m).
+- A futuro (22/10/2026): hacía falta un MDE posterior a 2018. Resuelto el 01/12/2026 con el MDS del VANT del IGN
+  del 13/10/2018 (ver la sección de esa fecha).
 
 ## Resultados de los scripts (27/10/2026)
 
@@ -234,8 +240,14 @@ el error sería de unos 15 m). Se comparan sólo segmentos en tierra firme estab
   −16.210 ± 8.308 m³, 40 % sobre 2σ con el signo esperado y 0 % con el contrario.
   Depósito: 6 píxeles, −6,57 m, 0 % con el signo esperado y 100 % con el
   contrario. Escarpa de control: 27 % y 15 %. El patrón se repite: no detectable.
-- **Tp7_04**: sesgo local del IGN −1,59 m (54 puntos); laderas sin evento −9,2 a
-  +0,8 m (p10 y p90, 139 puntos); sólo el −13,5 m del haz fuerte de 2025 en el
+- **Tp7_03 con el VANT** (01/12/2026; IGN 2013 «antes», MDS del VANT 13/10/2018 «después», 5 m;
+  polígonos `E1_cicatriz_y_deposito_VANT2018.gpkg`; zona estable `E1_zona_estable_VANT2018.gpkg`):
+  sesgo −0,90 m (desvío 1,73 m, NMAD 1,01 m). Cicatriz: 116 píxeles (2.900 m²), −7,32 m,
+  −21.236 m³ (detectable −21.080 ± 933 m³; 98 % sobre 2σ con el signo esperado). Depósito:
+  53 píxeles (1.325 m²), +4,98 m, 6.601 m³ (100 %). Escarpa de control: +0,06 m, 11 % y 9 %:
+  detectable. IoU con los polígonos del CBERS-4A: 0,10 (cicatriz) y 0,19 (depósito).
+- **Tp7_04**: sesgo local del IGN −1,64 m (69 puntos); laderas sin evento −9,0 a
+  +0,8 m (p10 y p90, 182 puntos); sólo el −13,4 m del haz fuerte de 2025 en el
   borde de la cicatriz queda claramente fuera.
 - **Tp7_05** (ampliación): interior urbano −8,3 mm/año (NMAD 2,6) → umbral
   −13,6 mm/año; franja de 150 m −12,9 mm/año, 44 % bajo el umbral; a 100 m de la
@@ -249,3 +261,26 @@ el error sería de unos 15 m). Se comparan sólo segmentos en tierra firme estab
 - snaphu 2.0.4 para Windows instalado desde step.esa.int en %USERPROFILE%\.snap\auxdata\snaphu\snaphu-v2.0.4_win64\bin (INSTALAR_SNAPHU2.bat). Corrida con TP7_CORRER_SNAPHU.bat: DEFO, MCF, una tesela, 17 min 50 s; bitácora snaphu_consola.log (código 0).
 - Snaphu Import: E1_CSK_X_ifg_barranca_radar_unw.dim. Statistics: fase envuelta −3,1416 a 3,1416 (media 0,027); Unw_Phase −990,3 a 44,7 rad (mediana −515,2). Coherencia del recorte: mediana 0,13. El rango (165 ciclos, 2,6 m en la línea de vista) es acumulación de saltos de ciclo en zonas incoherentes, no deformación.
 - Figuras 5 y 6 del Desarrollo (Fig_Tp7_SNAP_snaphu_export_import_300dpi.png y Fig_Tp7_SNAP_statistics_antes_despues_300dpi.png en 05_Resultados/05_Graficos/Figuras_del_desarrollo); guía (capítulo del Tp7): ruta del ejecutable y tiempo de la corrida.
+
+## MDS del VANT del IGN (01/12/2026)
+
+- Original: `MDS_Diamante_10cm.tif` del IGN (eBee Plus, 13/10/2018), 0,1 m, unos 980 × 1.410 m, POSGAR 2007 faja 5
+  (EPSG:5347), alturas elipsoidales; copiado a `00_COMUN/08_Originales_crudos/VANT_IGN_Diamante_20181013`.
+- Pasado a SRVN16 con GEOIDE-Ar16 (ondulación 17,61 a 17,62 m en el sitio) y promediado a 0,5 m (bloques de 5 × 5).
+  Productos en `02_Subsets_SNAP_QGIS/VANT_IGN_2018` (.dim + GeoTIFF + metadatos): el MDS, la diferencia con el IGN
+  2013 (VANT suavizado a 5 m y corrido, sesgo de las laderas −1,02 m restado) y el corredor de la escarpa.
+- Frente al IGN 2013: corrimiento de 1,5 m al este y 3,5 m al sur (corregido en `Tp7_03` con `--dx_despues -1.5
+  --dy_despues 3.5`); sesgo −0,71 m en la meseta (informe) y −0,90 m en la zona estable del script.
+- Cicatriz y depósito redibujados sobre la diferencia con una regla escrita (2 NMAD de la escarpa de control,
+  4,3 m; corredor de 25 m; depósito a menos de 60 m de la cicatriz, ladera abajo): cicatriz 2.865 m², unos 315 m
+  de largo y 9 m de ancho; depósito 1.298 m², a 23 m de la grieta, con el 79 % dentro del depósito del CBERS-4A.
+  Script: `00_Desarrollo_docente/Tp7_QGIS/figuras_mapas_20261201/trazar_cicatriz_deposito_VANT.py`.
+- Perfiles P1 a P3 (`04_Tablas_de_trabajo/E1_perfiles_VANT2018.gpkg`): la ceja retrocedió 3,5 m (P1), 7,5 m (P2)
+  y 8,0 m (P3) entre 2013 y 2018 (cota 3 m por debajo de la meseta).
+- ICESat-2 cada 20 m leído en la diferencia VANT − IGN: el punto de −13,4 m (haz fuerte, 11/05/2025) no muestra
+  cambio en 2018 (+0,9 m): ese retroceso es posterior a octubre de 2018. En el depósito, dos puntos de 2024 dan
+  +3,2 y +0,1 m frente al IGN donde el VANT da +4,5 y +4,9 m.
+- Coherencia de los pares HyP3 de 2018 (18/09–30/09 y 12/10–24/10) en el corredor: 0,27 y 0,29, contra 0,39 a
+  0,57 en laderas de control (informe `06_Bibliografia/Informe_MDS_VANT_Diamante_2018.docx`).
+- Pendiente: el tramo NE de la franja de descenso (el CONICET habla de 130 m a lo largo de la barranca y la franja
+  del VANT mide unos 430 m) y los polígonos se confirman con fotos de campo o imágenes de alta resolución de 2018.

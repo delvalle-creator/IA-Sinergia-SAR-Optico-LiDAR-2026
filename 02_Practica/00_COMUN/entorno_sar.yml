@@ -4,7 +4,7 @@
 #
 # Se instala UNA sola vez, desde el Miniforge Prompt:
 #
-#   cd /d D:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN
+#   cd /d G:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN
 #   conda env create -f entorno_sar.yml
 #   conda activate sar
 #   python comprobar_entorno.py

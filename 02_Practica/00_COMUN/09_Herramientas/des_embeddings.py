@@ -29,7 +29,7 @@ from matplotlib.lines import Line2D
 # Argumentos posicionales (las opciones que empiezan con "--", como --tierra_fuera del Tp6, se leen aparte).
 POS = [a for a in sys.argv[1:] if not a.startswith("--")]
 TP = POS[0]
-BASE = POS[1] if len(POS) > 1 else r"D:\CURSOS_CEREGEO_2026\02_Practica"
+BASE = POS[1] if len(POS) > 1 else r"G:\CURSOS_CEREGEO_2026\02_Practica"
 RADAR = POS[2] if len(POS) > 2 else "rgb"
 OUT = os.path.join(BASE, "00_COMUN", "09_Herramientas", "desarrollo_docente", TP, "embeddings")
 os.makedirs(OUT, exist_ok=True)

@@ -9,7 +9,7 @@ Tp2, Tp3, Tp8, Tp9 y Tp10 y deja una tabla por practico en
 
 USO (desde 00_COMUN\\09_Herramientas, entorno sar):
     python des_saocom_comparaciones.py
-    python des_saocom_comparaciones.py --base D:\\CURSOS_CEREGEO_2026\\02_Practica --solo Tp9
+    python des_saocom_comparaciones.py --base G:\\CURSOS_CEREGEO_2026\\02_Practica --solo Tp9
 
 Los SAOCOM (gamma0 lineal, 20 m) se llevan a la grilla de cada practico con
 interpolacion bilineal. Toda comparacion en dB se hace sobre medianas de dB;

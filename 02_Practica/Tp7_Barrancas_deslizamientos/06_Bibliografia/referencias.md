@@ -76,6 +76,13 @@ Sirven para fechar y ubicar; las magnitudes se toman de Soffiantini y Brunetto (
 - ASI – COSMO-SkyMed, escenas Himage y Spotlight de Diamante, octubre de 2018.
   Archivo del curso TelSAR 2018 (CEREGEO).
 - IGN. Modelo digital de elevaciones de 5 m (Diamante). Archivo del curso.
+- Instituto Geográfico Nacional. (2018). *Relevamiento aerofotográfico con VANT y Modelo
+  Digital de Superficie (MDS) de la localidad de Diamante, Provincia de Entre Ríos*
+  [Conjunto de datos]. IGN Argentina. ign.gob.ar
+  — Para qué: el único MDE posterior al evento; el «después» del volumen (pasos 4 y 5).
+- Informe del MDS del VANT de Diamante (01/12/2026), en esta carpeta:
+  `Informe_MDS_VANT_Diamante_2018.docx` (paso a SRVN16, ajuste con el IGN 2013, franja de
+  descenso, volumen del corredor y coherencia de HyP3).
 - ESA – Copernicus DEM GLO-30. Microsoft Planetary Computer:
   https://planetarycomputer.microsoft.com
 - NASA – ICESat-2 ATL08 versión 007. NSIDC DAAC, NASA Earthdata.

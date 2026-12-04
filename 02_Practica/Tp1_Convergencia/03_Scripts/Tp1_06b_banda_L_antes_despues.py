@@ -47,7 +47,7 @@ from matplotlib.patches import Patch, Rectangle  # noqa: E402
 
 # ---------------------------------------------------------------- parámetros (se pueden cambiar en la orden)
 ap = argparse.ArgumentParser(description="Banda L antes y durante la crecida de 2023 en B_CONCORDIA")
-ap.add_argument("--base", default=r"D:\CURSOS_CEREGEO_2026\02_Practica",
+ap.add_argument("--base", default=r"G:\CURSOS_CEREGEO_2026\02_Practica",
                 help="carpeta 02_Practica del curso")
 ap.add_argument("--muestra", type=int, default=20000, help="píxeles al azar para Orange")
 ap.add_argument("--semilla", type=int, default=2023, help="semilla fija del sorteo de la muestra")

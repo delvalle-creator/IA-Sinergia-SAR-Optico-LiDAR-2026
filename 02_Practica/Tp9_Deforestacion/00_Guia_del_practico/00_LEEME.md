@@ -7,7 +7,7 @@ Antes de empezar, en el **Miniforge Prompt**:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp9_Deforestacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp9_Deforestacion\03_Scripts
 ```
 
 Distribución sugerida del tiempo:

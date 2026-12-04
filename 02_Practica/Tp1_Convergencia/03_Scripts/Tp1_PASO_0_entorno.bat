@@ -9,8 +9,8 @@ echo   ^> conda env list
 call conda env list
 echo   ^> conda activate sar
 call conda activate sar
-echo   ^> cd /d D:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN
-cd /d "D:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN"
+echo   ^> cd /d G:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN
+cd /d "G:\CURSOS_CEREGEO_2026\02_Practica\00_COMUN"
 echo   ^> python comprobar_entorno.py
 echo.
 python -u comprobar_entorno.py

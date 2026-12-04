@@ -6,8 +6,8 @@ for %%D in ("%USERPROFILE%\miniforge3" "%LOCALAPPDATA%\miniforge3" "%ProgramData
 echo.
 echo   ^> conda activate sar
 call "%ACT%" sar
-echo   ^> cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
-cd /d "D:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts"
+echo   ^> cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts
+cd /d "G:\CURSOS_CEREGEO_2026\02_Practica\Tp1_Convergencia\03_Scripts"
 echo   ^> python Tp1_01_sitios_a_vector.py
 echo.
 python -u Tp1_01_sitios_a_vector.py

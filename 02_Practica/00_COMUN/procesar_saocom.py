@@ -31,7 +31,7 @@ Salida: Tp5_Incendios\\02_Subsets_SNAP_QGIS\\SAOCOM_gamma0\\
           SNAP_DIMAP, QGIS_GeoTIFF, RGB_copol_cruzada_cociente, Grafos_SNAP, LEEME_SAOCOM_gamma0.md
 
 USO (Miniforge Prompt, entorno sar):
-    python D:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\procesar_saocom.py
+    python G:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\procesar_saocom.py
     python ...\\procesar_saocom.py --rehacer
 SNAP baja solo el Copernicus DEM la primera vez (hace falta internet). 5 a 20 min por escena.
 """

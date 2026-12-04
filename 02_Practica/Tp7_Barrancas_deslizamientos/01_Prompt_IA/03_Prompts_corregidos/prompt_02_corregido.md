@@ -44,7 +44,9 @@
 >   (relevamiento del curso 2018; tiene autointersecciones).
 > - **MDE.** Recortados al sitio en `02_Subsets_SNAP_QGIS\QGIS_GeoTIFF`: IGN 5 m
 >   (vuelo de 2013, superficie, SRVN16), Copernicus DEM GLO-30 (TanDEM-X 2011–2015,
->   superficie, EGM2008) y FABDEM (terreno, EGM2008). Ninguno es posterior al evento.
+>   superficie, EGM2008) y FABDEM (terreno, EGM2008), anteriores al evento; y el MDS del
+>   vehículo aéreo no tripulado (VANT) del IGN del 13/10/2018 (`02_Subsets_SNAP_QGIS\VANT_IGN_2018`, 0,5 m, superficie,
+>   SRVN16, corrido 1,5 m al este y 3,5 m al sur del IGN), el único posterior al evento.
 > - **ICESat-2 ATL08** del sitio, ya filtrado por `Tp1_05` (control del MDE).
 >
 > **La pregunta:** ¿hay deformación previa en la ladera y qué volumen se

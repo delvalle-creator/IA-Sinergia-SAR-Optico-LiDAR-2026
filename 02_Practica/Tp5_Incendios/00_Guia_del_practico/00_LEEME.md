@@ -10,7 +10,7 @@ Miniforge Prompt:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\03_Scripts
 ```
 
 Compruebe que existen los insumos que el práctico no genera:
@@ -236,7 +236,7 @@ python Tp5_03_fusion.py --pixel 20 --regla mayoria
 Cada variante se valida con su propia muestra. Repártanse las variantes entre grupos. Desde la carpeta de scripts del Tp4:
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
 python Tp4_02_muestreo_estratificado.py --mapa ..\..\Tp5_Incendios\05_Resultados\02_Rasters\A1_variante_multisensor.tif --banda 1
 ```
 
@@ -261,7 +261,7 @@ Salida: `Tp5_Incendios\05_Resultados\04_Tablas\tabla_de_variantes_quemado.csv`.
 **Comparación en la superficie común.** Las cuatro variantes no cubren lo mismo (la V4 sólo donde hay las seis capas). Desde la carpeta del Tp5:
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\03_Scripts
 python Tp5_05_dominio_comun.py
 ```
 
@@ -287,7 +287,7 @@ Etiquetar severidad al azar es más difícil que etiquetar quemado: la referenci
 Vuelva a la carpeta del Tp5:
 
 ```
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp5_Incendios\03_Scripts
 python Tp5_04_gedi_cambio_de_altura.py --antes_desde 2019-10-01 --antes_hasta 2020-04-01 --despues_desde 2020-10-01 --despues_hasta 2021-03-31 --celda 100
 ```
 

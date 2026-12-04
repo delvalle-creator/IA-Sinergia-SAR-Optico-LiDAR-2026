@@ -26,7 +26,7 @@ Se puede cortar y volver a correr: saltea los pares ya recortados (--rehacer
 los pisa).
 
 USO (Miniforge Prompt, entorno sar):
-    python D:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\recortar_hyp3.py --sitio E_PARANA_DIAMANTE --tp Tp10
+    python G:\\CURSOS_CEREGEO_2026\\02_Practica\\00_COMUN\\recortar_hyp3.py --sitio E_PARANA_DIAMANTE --tp Tp10
 """
 import argparse
 import datetime as _dt

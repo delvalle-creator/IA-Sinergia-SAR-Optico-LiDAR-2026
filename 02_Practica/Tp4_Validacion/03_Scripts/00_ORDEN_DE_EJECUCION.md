@@ -25,7 +25,7 @@ Desde el Miniforge Prompt:
 
 ```
 conda activate sar
-cd /d D:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
+cd /d G:\CURSOS_CEREGEO_2026\02_Practica\Tp4_Validacion\03_Scripts
 ```
 
 **Paso 1.**

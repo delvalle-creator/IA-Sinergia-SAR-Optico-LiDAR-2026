@@ -1,0 +1,5 @@
+﻿forma,pixeles,area_m2,dz_medio_m,volumen_m3,volumen_detectable_m3,incertidumbre_m3,%_pixeles_sobre_2_desvios_signo_esperado,%_pixeles_sobre_2_desvios_signo_contrario,sesgo_restado_m,ruido_zona_estable_m,nmad_zona_estable_m
+cicatriz,116,2900.0,-7.32,-21235.8,-21080.0,933.0,98.3,0.0,-0.9,1.73,1.01
+deposito,53,1325.0,4.98,6601.3,6601.3,630.6,100.0,0.0,-0.9,1.73,1.01
+control_cicatriz,2158,53950.0,0.06,-60367.4,-38728.8,4024.0,11.2,9.2,-0.9,1.73,1.01
+control_deposito,2158,53950.0,0.06,63352.6,28531.3,4024.0,9.2,11.2,-0.9,1.73,1.01

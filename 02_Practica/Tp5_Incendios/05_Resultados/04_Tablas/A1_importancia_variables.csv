@@ -1,7 +1,7 @@
 ﻿variable,importancia
 dVH_C_dB,0.073
-dVV_C_dB,0.054
+dVV_C_dB,0.055
 dHV_L_ALOS2_dB,0.048
-dHV_SAOCOM_dB,0.155
-dNBR,0.341
-RdNBR,0.329
+dHV_SAOCOM_dB,0.153
+dNBR,0.344
+RdNBR,0.327

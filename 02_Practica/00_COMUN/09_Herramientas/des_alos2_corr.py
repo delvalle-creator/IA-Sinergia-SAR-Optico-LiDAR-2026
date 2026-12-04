@@ -2,7 +2,7 @@
 """Corrimiento del ALOS-2 ScanSAR (16/11/2023) frente al SAOCOM 11/11/2023 (SNAP) y al Sentinel-1 RTC 16/11/2023."""
 import os, sys, glob
 import numpy as np
-BASE = r"D:\CURSOS_CEREGEO_2026\02_Practica"
+BASE = r"G:\CURSOS_CEREGEO_2026\02_Practica"
 sys.path.insert(0, os.path.join(BASE, "00_COMUN"))
 from funciones_comunes import grilla_sitio, leer_en_grilla, s1_rtc_mas_cercana, s1_rtc, jrc_ocurrencia  # noqa
 from skimage.registration import phase_cross_correlation
