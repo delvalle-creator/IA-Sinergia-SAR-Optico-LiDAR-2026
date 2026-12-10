@@ -6,6 +6,13 @@
 (WGS84: −60,71 / −32,135 / −60,575 / −32,015; ventana tomada del polígono `.kml`
 de la escena COSMO-SkyMed Spotlight del 20/10/2018; la escena es un SLC, en geometría de radar, y sólo se usa su huella).
 
+**El proceso.** Soffiantini y Brunetto (2023) clasifican el movimiento como una expansión
+lateral: las arcillas plásticas de la base de la Formación Paraná se expulsan cuando su
+humedad supera el límite plástico, y los bloques de arriba se fracturan y bajan. El
+desplazamiento que midieron en 2019 fue sobre todo horizontal, hacia el oeste-noroeste; de
+ahí sale la dirección del movimiento esperado que usa `Tp7_02`. Es la fuente geológica
+central del práctico (referencia completa al final).
+
 **Horario:** jueves, 9 a 13 h.
 
 **Período de trabajo:** octubre de 2018. Es cuando se relevaron las grietas de la
@@ -27,6 +34,7 @@ barranca y cuando existe el par interferométrico en banda X (COSMO-SkyMed,
 | `07_Preguntas_y_entrega/` | Las preguntas, la rúbrica y **lo que deja el grupo** |
 | `09_Grafos_SNAP/` | Las cadenas de operadores InSAR de SNAP (TOPS para Sentinel-1, stripmap para COSMO-SkyMed), descriptas en su LEEME |
 | `08_Orange/` | Dos flujos de Orange: Tp7_A (coherencia por banda, zona y cobertura) y Tp7_B (ICESat-2 menos MDE por zona y MDE), con sus CSV |
+| `10_Articulo_barranca_Diamante/` | Scripts, tablas y capas del artículo que continúa este práctico (bandas X, C y L, VANT, ICESat-2, GEDI y NISAR). No hace falta para la clase. Ver su LEEME |
 | `NOTAS_TECNICAS.md` | Decisiones técnicas, limitaciones y hallazgos con datos reales |
 
 ## Los scripts
@@ -62,6 +70,9 @@ La presentación (diapositiva 30) habla de bandas C y L. Para octubre de 2018 **
 hay par en banda L**: SAOCOM-1A recién se lanzó ese mes. Las bandas disponibles
 son X (COSMO-SkyMed) y C (Sentinel-1). El script acepta L (`--l_desp`, `--l_coh`)
 para quien consiga un par SAOCOM de otro período, pero eso ya es otra pregunta.
+Después del práctico se procesó, para el artículo, un par ALOS-2 ScanSAR en banda L del
+04/09 al 16/10/2018 (42 días): da coherencia, no desplazamiento, y está en
+`10_Articulo_barranca_Diamante/`.
 
 ## Qué se entrega
 
@@ -87,3 +98,12 @@ para quien consiga un par SAOCOM de otro período, pero eso ya es otra pregunta.
 
 Si alguno falta, la guía dice qué hacer en cada paso. Las decisiones técnicas y
 los resultados con datos reales están en `NOTAS_TECNICAS.md`.
+
+## Referencia geológica del sitio
+
+Soffiantini, J. y Brunetto, E. (2023). Retroceso de la barranca del río Paraná en la
+costa de la ciudad de Diamante, Entre Ríos. Evidencias geomecánicas, controles y
+evolución temporal del proceso de remoción en masa. *Revista de la Asociación Geológica
+Argentina*, 80(2), 217–239. https://revista.geologica.org.ar/raga/article/view/1656
+
+Las demás referencias están en `06_Bibliografia/referencias.md`.

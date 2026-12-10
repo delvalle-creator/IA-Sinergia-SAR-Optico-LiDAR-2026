@@ -1,0 +1,6 @@
+terreno,icesat2_n,icesat2_mediana_m,icesat2_nmad_m,gedi_n,gedi_mediana_m,gedi_nmad_m
+Toda el área,10237,-0.99,0.64,8502,-1.0,0.98
+Menos de 3°,5444,-0.84,0.39,4348,-0.86,0.74
+3 a 15°,3952,-1.2,0.89,3294,-1.04,1.12
+15° o más,821,-4.81,3.48,847,-4.22,3.89
+A menos de 300 m del frente,171,-2.89,2.32,197,-1.68,1.87

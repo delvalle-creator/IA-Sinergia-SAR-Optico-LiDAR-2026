@@ -1,0 +1,17 @@
+grupo,diferencia,n,mediana,media,desvio,NMAD
+todos,ICESat-2 (SRVN16) - IGN 5 m,10237,-0.99,-1.9,2.72,0.64
+todos,ICESat-2 - GLO-30,12505,-0.06,-0.58,2.13,0.85
+todos,ICESat-2 - FABDEM,12521,-0.07,-0.39,1.89,0.89
+fuertes,ICESat-2 (SRVN16) - IGN 5 m,5380,-1.0,-1.97,2.78,0.65
+fuertes,ICESat-2 - GLO-30,6586,-0.07,-0.59,2.0,0.85
+fuertes,ICESat-2 - FABDEM,6594,-0.07,-0.39,1.73,0.88
+"fuertes, pendiente<0,05",ICESat-2 (SRVN16) - IGN 5 m,4984,-0.97,-1.87,2.66,0.6
+"fuertes, pendiente<0,05",ICESat-2 - GLO-30,6186,-0.04,-0.5,1.88,0.81
+"fuertes, pendiente<0,05",ICESat-2 - FABDEM,6192,-0.05,-0.31,1.59,0.84
+ladera,ICESat-2 (SRVN16) - IGN 5 m,261,-2.19,-3.52,4.53,1.77
+ladera,ICESat-2 - GLO-30,278,-1.6,-2.03,2.66,1.65
+ladera,ICESat-2 - FABDEM,278,-0.66,-1.13,2.62,1.88
+anillo,ICESat-2 (SRVN16) - IGN 5 m,350,-1.92,-2.93,3.09,1.3
+anillo,ICESat-2 - GLO-30,400,-1.3,-1.8,2.87,1.68
+anillo,ICESat-2 - FABDEM,400,-0.35,-1.05,2.69,1.38
+todos,GEDI L2A (SRVN16) - IGN 5 m,8502,-1.0,-1.57,2.81,0.98

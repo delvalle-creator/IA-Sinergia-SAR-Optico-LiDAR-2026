@@ -52,6 +52,7 @@ Los archivos `.md` se leen formateados en GitHub, o en VS Code con `Ctrl+Shift+V
 | `02_Practica/Guia sintetica` | Guía sintética de cada práctico (`Tp1_sintético.pdf` a `Tp10_sintético.pdf`) |
 | `02_Practica/00_COMUN` | Programas comunes, entorno `entorno_sar.yml`, áreas de estudio, conexiones WMS de CONAE y herramientas |
 | `02_Practica/Tp1_…` a `Tp10_…` | Guía, prompts de IA, scripts, tablas, bibliografía, preguntas, flujos de Orange y grafos de SNAP de cada práctico |
+| `02_Practica/Tp7_Barrancas_deslizamientos/10_Articulo_barranca_Diamante` | Scripts, tablas y capas del artículo sobre la barranca de Diamante que continúa el Tp7 |
 
 ## Lo que no está en este repositorio
 
@@ -73,6 +74,6 @@ Las imágenes Pléiades y Pléiades Neo de `02_Practica/00_COMUN/10_Alta_resoluc
 
 ## Cómo citar
 
-del Valle, H. F. (2026, 4 de diciembre). *Sinergias multisensor y estrategias de fusión SAR-Óptico-LiDAR para evaluación de emergencias ambientales. Curso de posgrado, Diamante (Entre Ríos), Argentina, 2026* (Versión 1.7.0) [Materiales del Curso de Posgrado, Maestría Profesional en Geomática Aplicada a la Gestión de Riesgos Ambientales, CeReGeo, FCyT, UADER, en articulación con el CICyTTP-CONICET, dictado en octubre y noviembre de 2026]. Zenodo. https://doi.org/10.5281/zenodo.24834407
+del Valle, H. F. (2026, 10 de diciembre). *Sinergias multisensor y estrategias de fusión SAR-Óptico-LiDAR para evaluación de emergencias ambientales. Curso de posgrado, Diamante (Entre Ríos), Argentina, 2026* (Versión 1.8.0) [Materiales del Curso de Posgrado, Maestría Profesional en Geomática Aplicada a la Gestión de Riesgos Ambientales, CeReGeo, FCyT, UADER, en articulación con el CICyTTP-CONICET, dictado en octubre y noviembre de 2026]. Zenodo. https://doi.org/10.5281/zenodo.23929604
 
 También puede usar el botón **Cite this repository** de GitHub o el archivo `CITATION.cff`.

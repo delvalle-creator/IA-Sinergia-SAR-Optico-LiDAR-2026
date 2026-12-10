@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Si usa este material, cítelo de la siguiente manera."
 title: "Sinergias multisensor y estrategias de fusión SAR-Óptico-LiDAR para evaluación de emergencias ambientales. Curso de posgrado, Diamante (Entre Ríos), Argentina, 2026"
 type: dataset
-version: 1.7.0
-date-released: 2026-12-04
+version: 1.8.0
+date-released: 2026-12-10
 authors:
   - family-names: "del Valle"
     given-names: "Héctor Francisco"
@@ -51,14 +51,14 @@ preferred-citation:
       given-names: "Héctor Francisco"
       orcid: "https://orcid.org/0000-0002-3329-1057"
       affiliation: "Centro Regional de Geomática (CeReGeo), Facultad de Ciencia y Tecnología (FCyT), Universidad Autónoma de Entre Ríos (UADER); Laboratorio de Ecología, Meteorología y Gestión de Fuegos (LEMIV), Facultad de Ingeniería, Universidad Nacional de la Patagonia San Juan Bosco (UNPSJB)"
-  version: 1.7.0
+  version: 1.8.0
   year: 2026
   month: 12
-  date-published: 2026-12-04
+  date-published: 2026-12-10
   publisher:
     name: "Zenodo"
-  doi: 10.5281/zenodo.24834407
-  url: "https://doi.org/10.5281/zenodo.24834407"
+  doi: 10.5281/zenodo.23929604
+  url: "https://doi.org/10.5281/zenodo.23929604"
   license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/delvalle-creator/IA-Sinergia-SAR-Optico-LiDAR-2026"
 abstract: >-

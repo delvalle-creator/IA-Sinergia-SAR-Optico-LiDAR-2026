@@ -18,3 +18,4 @@ _to_delete*/
 *.data/
 # Excepciones que sí van
 !02_Practica/00_COMUN/01_AOI/sitios_curso.gpkg
+!02_Practica/Tp7_Barrancas_deslizamientos/10_Articulo_barranca_Diamante/Capas/*.gpkg

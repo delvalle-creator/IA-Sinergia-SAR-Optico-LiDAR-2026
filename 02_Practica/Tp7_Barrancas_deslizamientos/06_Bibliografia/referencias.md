@@ -34,7 +34,8 @@ sirve en este práctico.
   https://revista.geologica.org.ar/raga/article/view/1656 (también en
   https://ri.conicet.gov.ar/handle/11336/221864)
   — Para qué: la fuente geológica central del práctico: mecanismo (expansión
-  lateral), fechas y magnitudes del movimiento (preguntas 9 y 10).
+  lateral), fechas y magnitudes del movimiento (preguntas 9 y 10), y dirección
+  del movimiento esperado en la regla de signo de `Tp7_02` (paso 3).
 
 ## Referencias de método
 

@@ -54,14 +54,15 @@ Cada respuesta cita el archivo (y la fila o banda) del que sale la cifra.
 
 9. **Limitaciones.** Enumere tres limitaciones de este análisis que no se pueden
    resolver con los datos del curso (por ejemplo: LOS frente a movimiento real
-   de una ladera que se desplaza hacia el río; ausencia de banda L en 2018;
+   de una ladera que se desplaza hacia el río (Soffiantini y Brunetto, 2023); ausencia de banda L en 2018;
    pixel de 40 m de HyP3 frente al ancho de la barranca) y diga cómo cambiarían
    la respuesta.
 
 10. **Registros locales.** La diapositiva 30 pide «confirmar los eventos con
     registros locales antes de elegir las fechas». ¿Qué registro encontró
     (municipio, prensa, Defensa Civil) y coincide con el período del par X?
-    ¿Qué toma de la prensa y qué de una fuente revisada por pares?
+    ¿Qué toma de la prensa y qué de una fuente revisada por pares (Soffiantini y
+    Brunetto, 2023; ver `06_Bibliografia/referencias.md`)?
 
 11. **Diseño.** Diseñe el relevamiento que haría falta para medir el próximo
     evento (sensor, banda, geometría, revisita, MDE posterior, GNSS) y justifique

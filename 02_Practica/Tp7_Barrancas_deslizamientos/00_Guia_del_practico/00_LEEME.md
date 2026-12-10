@@ -321,7 +321,8 @@ mídalo y anótelo.
   incidencia del COSMO en SNAP y páselos con `--pasada_x --rumbo_x --inc_x`; los
   de HyP3 se leen solos. Con las dos pasadas iguales, el script proyecta en cada
   LOS un movimiento hipotético hacia el ONO (`--mov_azimut 292.5
-  --mov_inclinacion 5`) y exige ese signo; si las pasadas difieren o no se
+  --mov_inclinacion 5`), como el que midieron Soffiantini y Brunetto (2023) en
+  2019, y exige ese signo; si las pasadas difieren o no se
   declaran, informa la coincidencia de detección sin signo. Con los datos del
   curso las dos son descendentes (COSMO incidencia 59,6°, Sentinel-1 38,9°).
 
@@ -650,3 +651,10 @@ de SNAPHU que usó.
   hipotética a fisuras con umbral de 2σ.
 - **Embeddings AlphaEarth.** `python Tp7_06_embeddings_cambio.py` mide la
   semejanza 2018–2025 por zona, con el umbral en el percentil 10 de la ladera.
+
+## Referencia geológica del sitio
+
+Soffiantini, J. y Brunetto, E. (2023). Retroceso de la barranca del río Paraná en la
+costa de la ciudad de Diamante, Entre Ríos. Evidencias geomecánicas, controles y
+evolución temporal del proceso de remoción en masa. *Revista de la Asociación Geológica
+Argentina*, 80(2), 217–239. https://revista.geologica.org.ar/raga/article/view/1656
