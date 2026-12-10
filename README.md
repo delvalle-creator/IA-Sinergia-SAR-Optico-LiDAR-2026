@@ -13,6 +13,7 @@ Laboratorio de Ecología, Meteorología y Gestión de Fuegos (LEMIV), Facultad d
 | | DOI |
 |---|---|
 | Todas las versiones (DOI de concepto) | [10.5281/zenodo.23929604](https://doi.org/10.5281/zenodo.23929604) |
+| Versión 1.8.0 | [10.5281/zenodo.25066206](https://doi.org/10.5281/zenodo.25066206) |
 | Versión 1.7.0 | [10.5281/zenodo.24834407](https://doi.org/10.5281/zenodo.24834407) |
 | Versión 1.6.1 | [10.5281/zenodo.24424981](https://doi.org/10.5281/zenodo.24424981) |
 | Versión 1.6.0 | [10.5281/zenodo.24424779](https://doi.org/10.5281/zenodo.24424779) |
@@ -74,6 +75,6 @@ Las imágenes Pléiades y Pléiades Neo de `02_Practica/00_COMUN/10_Alta_resoluc
 
 ## Cómo citar
 
-del Valle, H. F. (2026, 10 de diciembre). *Sinergias multisensor y estrategias de fusión SAR-Óptico-LiDAR para evaluación de emergencias ambientales. Curso de posgrado, Diamante (Entre Ríos), Argentina, 2026* (Versión 1.8.0) [Materiales del Curso de Posgrado, Maestría Profesional en Geomática Aplicada a la Gestión de Riesgos Ambientales, CeReGeo, FCyT, UADER, en articulación con el CICyTTP-CONICET, dictado en octubre y noviembre de 2026]. Zenodo. https://doi.org/10.5281/zenodo.23929604
+del Valle, H. F. (2026, 10 de diciembre). *Sinergias multisensor y estrategias de fusión SAR-Óptico-LiDAR para evaluación de emergencias ambientales. Curso de posgrado, Diamante (Entre Ríos), Argentina, 2026* (Versión 1.8.0) [Materiales del Curso de Posgrado, Maestría Profesional en Geomática Aplicada a la Gestión de Riesgos Ambientales, CeReGeo, FCyT, UADER, en articulación con el CICyTTP-CONICET, dictado en octubre y noviembre de 2026]. Zenodo. https://doi.org/10.5281/zenodo.25066206
 
 También puede usar el botón **Cite this repository** de GitHub o el archivo `CITATION.cff`.

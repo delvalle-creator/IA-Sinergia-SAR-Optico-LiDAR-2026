@@ -16,6 +16,9 @@ identifiers:
     value: 10.5281/zenodo.23929604
     description: "DOI de concepto (todas las versiones)"
   - type: doi
+    value: 10.5281/zenodo.25066206
+    description: "DOI de la versión 1.8.0"
+  - type: doi
     value: 10.5281/zenodo.24834407
     description: "DOI de la versión 1.7.0"
   - type: doi
@@ -57,8 +60,8 @@ preferred-citation:
   date-published: 2026-12-10
   publisher:
     name: "Zenodo"
-  doi: 10.5281/zenodo.23929604
-  url: "https://doi.org/10.5281/zenodo.23929604"
+  doi: 10.5281/zenodo.25066206
+  url: "https://doi.org/10.5281/zenodo.25066206"
   license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/delvalle-creator/IA-Sinergia-SAR-Optico-LiDAR-2026"
 abstract: >-
